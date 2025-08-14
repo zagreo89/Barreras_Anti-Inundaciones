@@ -1,0 +1,215 @@
+﻿<html lang="es">
+<head>
+
+    <title>Proyecto Integrador</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="icon.png">
+
+    <style>
+        /*Encabezado*/
+        .header {
+            background-image: url(Portada_new.png);
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+        }
+
+            .header h1 {
+                font-size: 48px;
+                margin: 0;
+            }
+
+        /*Nav barr*/
+        .nav {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #111;
+            overflow-x: hidden;
+            transition: 0.5s;
+            padding-top: 60px;
+        }
+
+            .nav a {
+                cursor: pointer;
+                padding: 10px 15px;
+                text-decoration: none;
+                font-size: 20px;
+                color: #818181;
+                display: block;
+                transition: 0.3s;
+            }
+
+                .nav a:hover {
+                    color: #ffffff;
+                }
+
+        .main {
+            transition: margin-left .5s;
+            padding: 16px;
+        }
+
+        .closebtn {
+            position: absolute;
+            top: 0;
+            right: 25px;
+            font-size: 36px;
+            margin-left: 50px;
+        }
+
+        /*footer*/
+        .footer {
+            background-color: #f8f8f8;
+            padding: 20px 0;
+            color: #333;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-column {
+            flex: 1;
+        }
+
+        .img {
+            max-width: 500px;
+        }
+
+        /*Contenedores*/
+        .container {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .column {
+            flex: 1;
+            text-align: center;
+            padding: 20px;
+        }
+
+            .column h2 {
+                margin-bottom: 10px;
+            }
+
+            .column p {
+                margin-bottom: 20px;
+            }
+
+            .column img {
+                max-width: 100%;
+            }
+    </style>
+</head>
+
+<body style="background-color: #E9F1FA">
+
+    <div class="nav" id="mynav">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="Integradora.html">Inicio</a>
+        <a href="Servicios.html">Servicios</a>
+        <a href="RS.html">Redes Sociales</a>
+        <a herf="Pedidos.php">Pedidos</a>
+    </div>
+
+    <div class="main">
+        <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776;</span>
+    </div>
+
+    <script>
+        function openNav() {
+            document.getElementById("mynav").style.width = "250px";
+            document.getElementsByClassName("main")[0].style.marginLeft = "250px";
+        }
+
+        function closeNav() {
+            document.getElementById("mynav").style.width = "0";
+            document.getElementsByClassName("main")[0].style.marginLeft = "0";
+        }
+    </script>
+
+    <header class="header">
+        <h1>Servicios</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="column">
+            <h2>Puerta Enrollable</h2>
+            <p>
+                Puerta Enrollable Tamaño Casa
+                <br />
+                Puerta Enrollable Tamaño Negocio
+                <br />
+                Puerta Enrollable Tamaño Industrial
+            </p>
+            <img src="Puerta.png" alt="Imagen 1">
+        </div>
+
+        <div class="column">
+            <h2>Ventana Contra El Agua</h2>
+            <p>
+                Ventana Contra Agua Tamaño Casa
+                <br />
+                Ventana Contra Agua Tamaño Negocio
+                <br />
+                Ventana Contra Agua Tamaño Industrial
+            </p>
+            <img src="Ventana.png" alt="Imagen 2">
+        </div>
+
+        <div class="column">
+            <h2>Barrera Contra El Agua</h2>
+            <p>
+                Barrera Contra el Agua Para la Casa
+                <br />
+                Barrera Contra el Agua Para la Colonia
+                <br />
+                Barrera Contra el Agua Para un Negocio
+                <br />
+                Barrera Contra el Agua Para una Industria
+            </p>
+            <img src="Barrera.png" alt="Imagen 3">
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+
+                <div class="footer-column">
+                    <img src="Footer2.png" alt="img" class="img">
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p>Teléfono: ## #### ####</p>
+                    <p>Correo: equipo7@gmail.com</p>
+                    <p>Horario: Lunes-Viernes, 9am - 5pm</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
